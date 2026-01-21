@@ -1,6 +1,6 @@
 # 微信公众平台配置
 # 请在微信公众平台后台获取以下信息
-APP_ID=wxd5dedb117233c33f
-APP_SECRET=3be5a13d5d0350b6f48027b2b7fb620f
-PUBLIC_ACCOUNT_NAME=hylin
+APP_ID=
+APP_SECRET=
+PUBLIC_ACCOUNT_NAME=
 
